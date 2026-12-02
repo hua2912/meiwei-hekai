@@ -1,0 +1,124 @@
+{
+  "passwordSecret": [
+    {
+      "type": "hmac-sha256",
+      "version": 1
+    }
+  ],
+  "tokenSecret": "请填写随机字符串",
+  "tokenExpiresIn": 7200,
+  "tokenExpiresThreshold": 600,
+  "passwordErrorLimit": 6,
+  "bindTokenToDevice": false,
+  "passwordErrorRetryTime": 3600,
+  "autoSetInviteCode": false,
+  "forceInviteCode": false,
+  "requestAuthSecret": "请填写随机字符串",
+  "idCardCertifyLimit": 1,
+  "realNameCertifyLimit": 5,
+  "sensitiveInfoEncryptSecret": "",
+  "app": {
+    "tokenExpiresIn": 2592000,
+    "oauth": {
+      "weixin": {
+        "appid": "请填写你的AppID",
+        "appsecret": "请填写你的AppSecret"
+      },
+      "apple": {
+        "bundleId": "苹果开发者后台获取的bundleId"
+      }
+    }
+  },
+  "mp-weixin": {
+    "oauth": {
+      "weixin": {
+        "appid": "请填写你的小程序AppID",
+        "appsecret": "请填写你的小程序AppSecret"
+      }
+    }
+  },
+  "web": {
+    "oauth": {
+      "h5-weixin": {
+        "appid": "请填写你的AppID",
+        "appsecret": "请填写你的AppSecret"
+      },
+      "weixin-h5": {
+        "appid": "请填写你的AppID",
+        "appsecret": "请填写你的AppSecret"
+      },
+      "web-weixin": {
+        "appid": "请填写你的AppID",
+        "appsecret": "请填写你的AppSecret"
+      },
+      "weixin-web": {
+        "appid": "请填写你的AppID",
+        "appsecret": "请填写你的AppSecret"
+      }
+    }
+  },
+  "mp-alipay": {
+    "oauth": {
+      "alipay": {
+        "appid": "请参考支付宝小程序文档填写",
+        "privateKey": "请参考支付宝小程序文档填写"
+      }
+    }
+  },
+  "service": {
+    "sms": {
+      "name": "请填写短信服务名称",
+      "codeExpiresIn": 300,
+      "smsKey": "请填写短信服务Key",
+      "smsSecret": "请填写短信服务Secret",
+      "scene": {
+        "templateId": "请填写短信模板ID",
+        "login": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "login-by-sms": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "register": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "bind": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "bind-mobile": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "bind-mobile-by-sms": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "unbind": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "unbind-mobile": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "unbind-mobile-by-sms": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        },
+        "reset-pwd-by-sms": {
+          "templateId": "请填写短信模板ID",
+          "codeExpiresIn": 240
+        }
+      }
+    },
+    "univerify": {
+      "appid": "请填写你的AppID",
+      "apiKey": "请填写你的ApiKey",
+      "apiSecret": "请填写你的ApiSecret"
+    }
+  }
+}
