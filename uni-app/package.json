@@ -1,8 +1,8 @@
 {
     "id": "ila-user-id-login",
-    "name": "大学食堂点餐小程序（uni-app 版）",
+    "name": "美味河开（uni-app 版）",
     "version": "0.1.0",
-    "description": "面向高校食堂的线上点餐小程序，开发中版本。",
+    "description": "美味河开 · 河南开放大学食堂点餐小程序，开发中版本。",
     "main": "main.js",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1"
