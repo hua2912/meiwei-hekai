@@ -15,6 +15,11 @@
 
 > 根目录保持为 React 原型，是因为仓库的 GitHub Pages 直接以根目录发布；小程序代码放在 `uni-app/` 子目录中。
 
+## 相关仓库
+
+- [canteen-user-app](https://github.com/hua2912/canteen-user-app)：用户端（uni-app），开发中
+- [canteen-admin](https://github.com/hua2912/canteen-admin)：后台面板（uni-admin，已实现窗口管理），开发中
+
 ## 已实现
 
 - 食堂切换：北1楼 / 北2楼 / 南1楼 / 南2楼
